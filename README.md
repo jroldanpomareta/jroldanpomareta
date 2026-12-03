@@ -92,7 +92,12 @@
 
 <table>
 <tr>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="45"><br>MongoDB</td>
+<td align="center" width="100">
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="45"><br>MongoDB
+</td>
+<td align="center" width="100">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="45"><br>PostgreSQL
+</td>
 </tr>
 </table>
 
