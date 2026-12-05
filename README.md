@@ -57,7 +57,7 @@
 <td align="center" width="100"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="45"><br>MySQL</td>
 <td align="center" width="100"><img src="https://www.h2database.com/html/images/h2-logo.png" width="45"><br>H2</td>
 <td align="center" width="100"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="45"><br>MongoDB</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="45"><br>PostgreSQL<td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="45"><br>PostgreSQL
 </tr>
 </table>
 
