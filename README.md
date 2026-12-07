@@ -30,7 +30,7 @@
 </p>
 
 
-## 🛠️ Stack técnico
+<h2 align="center">🛠️ Stack técnico</h2>
 
 ### Backend
 
