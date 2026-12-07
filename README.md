@@ -63,15 +63,29 @@
 
 ### Calidad, testing y seguridad
 
-<table>
+<table align="center">
 <tr>
-<td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" width="45"><br>SonarQube</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="45"><br>Postman</td>
-<td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="45"><br>Swagger</td>
-<td align="center" width="100"><img src="https://junit.org/assets/img/junit5-logo.png" width="45"><br>JUnit 5</td>
-<td align="center" width="100"><img src="https://api.iconify.design/fa6-solid/vial.svg?color=%2370d64b" width="45"><br>Mockito</td>
-<td align="center" width="100"><img src="https://api.iconify.design/fa6-solid/key.svg?color=%23ffffff" width="45"><br>JWT</td>
-<td align="center" width="100"><img src="https://api.iconify.design/fa6-solid/code.svg?color=%23ffffff" width="45"><br>JSON</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" width="45"><br>SonarQube
+</td>
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" width="45"><br>Postman
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="45"><br>Swagger
+</td>
+<td align="center" width="100">
+<img src="https://junit.org/assets/img/junit5-logo.png" width="45"><br>JUnit 5
+</td>
+<td align="center" width="100">
+<img src="https://api.iconify.design/fa6-solid/vial.svg?color=%2370d64b" width="45"><br>Mockito
+</td>
+<td align="center" width="100">
+<img src="https://api.iconify.design/fa6-solid/key.svg?color=%23ffffff" width="45"><br>JWT
+</td>
+<td align="center" width="100">
+<img src="https://api.iconify.design/fa6-solid/code.svg?color=%23ffffff" width="45"><br>JSON
+</td>
 </tr>
 </table>
 
