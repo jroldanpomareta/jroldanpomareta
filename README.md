@@ -150,9 +150,9 @@
   </tr>
 </table>
 
-<h2>🎓 Certificaciones y formación</h2>
+<h2 align="center">🎓 Certificaciones y formación</h2>
 
-<h3>🏆 Certificaciones</h3>
+<h3 align="center">🏆 Certificaciones</h3>
 
 <ul>
   <li>Oracle Cloud Infrastructure 2025 Foundations Associate</li>
@@ -160,7 +160,7 @@
   <li>GH-300 – GitHub Copilot</li>
 </ul>
 
-<h3>📚 Formación y programas de especialización</h3>
+<h3 align="center">📚 Formación y programas de especialización</h3>
 
 <ul>
   <li><strong>Programa de Especialización en Desarrollo Backend Java e IA Generativa</strong> · Accenture y Universidad San Pablo CEU · 2026</li>
@@ -175,7 +175,7 @@
   <li>Gestión de Proyectos con Metodologías Ágiles y Lean</li>
 </ul>
 
-<h3>🌍 Idiomas</h3>
+<h3 align="center">🌍 Idiomas</h3>
 
 <ul>
   <li>Español: Nativo</li>
