@@ -32,7 +32,7 @@
 
 <h2 align="center">🛠️ Stack técnico</h2>
 
-### Backend
+<h3 align="center">Backend</h3>
 
 <table align="center" border="1" cellpadding="10" cellspacing="10" bordercolor="#303640">
 <tr>
@@ -48,7 +48,7 @@
 </tr>
 </table>
 
-### Bases de datos
+<h3 align="center">Bases de datos</h3>
 
 <table align="center" border="1" cellpadding="10" cellspacing="10" bordercolor="#303640">
 <tr>
@@ -60,7 +60,7 @@
 </tr>
 </table>
 
-### Calidad, testing y seguridad
+<h3 align="center">Calidad, testing y seguridad</h3>
 
 <table align="center" border="1" cellpadding="10" cellspacing="10" bordercolor="#303640">
 <tr>
@@ -74,7 +74,7 @@
 </tr>
 </table>
 
-### DevOps y herramientas
+<h3 align="center">DevOps y herramientas</h3>
 
 <table align="center" border="1" cellpadding="10" cellspacing="10" bordercolor="#303640">
 <tr>
@@ -88,7 +88,7 @@
 </table>
 
 
-<h2>📂 Proyectos</h2>
+<h2 align="center">📂 Proyectos</h2>
 
 <table>
   <tr>
