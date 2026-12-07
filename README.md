@@ -29,78 +29,64 @@
   Actualmente desarrollo proyectos orientados a buenas prácticas, testing y diseño de aplicaciones mantenibles.
 </p>
 
+
 ## 🛠️ Stack técnico
 
 ### Backend
 
-<table>
+<table align="center" border="1" cellpadding="10" cellspacing="10" bordercolor="#303640">
 <tr>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="45"><br>Java</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="45"><br>Java EE</td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/springboot/6DB33F" width="45"><br>Spring Boot</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="45"><br>Spring MVC</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="45"><br>Spring Data</td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/springsecurity/6DB33F" width="45"><br>Spring Security</td>
-</tr>
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=hibernate&theme=dark" width="45"><br>Hibernate</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=maven&theme=dark" width="45"><br>Maven</td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tomcat/tomcat-original.svg" width="45"><br>Apache Tomcat</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="40"><br>Java</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="40"><br>Java EE</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://cdn.simpleicons.org/springboot/6DB33F" width="40"><br>Spring Boot</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="40"><br>Spring MVC</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="40"><br>Spring Data</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://cdn.simpleicons.org/springsecurity/6DB33F" width="40"><br>Spring Security</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=hibernate&theme=dark" width="40"><br>Hibernate</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=maven&theme=dark" width="40"><br>Maven</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tomcat/tomcat-original.svg" width="40"><br>Tomcat</td>
 </tr>
 </table>
 
 ### Bases de datos
 
-<table>
+<table align="center" border="1" cellpadding="10" cellspacing="10" bordercolor="#303640">
 <tr>
-<td align="center" width="100"><img src="https://img.icons8.com/fluency/48/database.png" width="45"><br>SQL</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="45"><br>MySQL</td>
-<td align="center" width="100"><img src="https://www.h2database.com/html/images/h2-logo.png" width="45"><br>H2</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="45"><br>MongoDB</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="45"><br>PostgreSQL
+<td align="center" width="100" bgcolor="#111820"><img src="https://img.icons8.com/fluency/48/database.png" width="40"><br>SQL</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="40"><br>MySQL</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://www.h2database.com/html/images/h2-logo.png" width="40"><br>H2</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40"><br>MongoDB</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="40"><br>PostgreSQL</td>
 </tr>
 </table>
 
 ### Calidad, testing y seguridad
 
-<table align="center">
+<table align="center" border="1" cellpadding="10" cellspacing="10" bordercolor="#303640">
 <tr>
-<td align="center" width="100">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" width="45"><br>SonarQube
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=postman&theme=dark" width="45"><br>Postman
-</td>
-<td align="center" width="100">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="45"><br>Swagger
-</td>
-<td align="center" width="100">
-<img src="https://junit.org/assets/img/junit5-logo.png" width="45"><br>JUnit 5
-</td>
-<td align="center" width="100">
-<img src="https://api.iconify.design/fa6-solid/vial.svg?color=%2370d64b" width="45"><br>Mockito
-</td>
-<td align="center" width="100">
-<img src="https://api.iconify.design/fa6-solid/key.svg?color=%23ffffff" width="45"><br>JWT
-</td>
-<td align="center" width="100">
-<img src="https://api.iconify.design/fa6-solid/code.svg?color=%23ffffff" width="45"><br>JSON
-</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" width="40"><br>SonarQube</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="40"><br>Postman</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="40"><br>Swagger</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://junit.org/assets/img/junit5-logo.png" width="40"><br>JUnit 5</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://api.iconify.design/fa6-solid/vial.svg?color=%2370d64b" width="40"><br>Mockito</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://api.iconify.design/fa6-solid/key.svg?color=%23ffffff" width="40"><br>JWT</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://api.iconify.design/fa6-solid/code.svg?color=%23ffffff" width="40"><br>JSON</td>
 </tr>
 </table>
 
 ### DevOps y herramientas
 
-<table>
+<table align="center" border="1" cellpadding="10" cellspacing="10" bordercolor="#303640">
 <tr>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="45"><br>Docker</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="45"><br>Git</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="45"><br>GitHub</td>
-<td align="center" width="100"><img src="https://github.githubassets.com/images/modules/site/copilot/copilot.png" width="45"><br>GitHub Copilot</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=eclipse&theme=dark" width="45"><br>Eclipse</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="45"><br>VS Code</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40"><br>Docker</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="40"><br>Git</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="40"><br>GitHub</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://github.githubassets.com/images/modules/site/copilot/copilot.png" width="40"><br>GitHub Copilot</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=eclipse&theme=dark" width="40"><br>Eclipse</td>
+<td align="center" width="100" bgcolor="#111820"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="40"><br>VS Code</td>
 </tr>
 </table>
+
 
 <h2>📂 Proyectos</h2>
 
