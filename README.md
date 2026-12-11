@@ -154,11 +154,41 @@
 
 <h3 align="center">🏆 Certificaciones</h3>
 
-<ul>
-  <li>Oracle Cloud Infrastructure 2025 Foundations Associate</li>
-  <li>Cisco Certified Support Technician Cybersecurity</li>
-  <li>GH-300 – GitHub Copilot</li>
-</ul>
+
+<h3 align="center">🏆 Certificaciones</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="URL_DE_TU_INSIGNIA_ORACLE">
+        <img src="URL_IMAGEN_ORACLE" width="120">
+      </a>
+      <br>
+      <strong>Oracle Cloud Infrastructure</strong>
+      <br>
+      Foundations Associate 2025
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/badges/8f406cc2-fab8-4e2f-97ec-6944c51a22fa/public_url">
+        <img src="URL_IMAGEN_CISCO" width="120">
+      </a>
+      <br>
+      <strong>Cisco CCST</strong>
+      <br>
+      Cybersecurity
+    </td>
+    <td align="center" width="33%">
+      <a href="URL_DE_TU_CERTIFICADO_GH300">
+        <img src="URL_IMAGEN_GH300" width="120">
+      </a>
+      <br>
+      <strong>GH-300</strong>
+      <br>
+      GitHub Copilot
+    </td>
+  </tr>
+</table>
+
 
 <h3 align="center">📚 Formación y programas de especialización</h3>
 
