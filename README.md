@@ -152,22 +152,21 @@
 
 <h2 align="center">🎓 Certificaciones y formación</h2>
 
+
 <h3 align="center">🏆 Certificaciones</h3>
 
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <a href="URL_DE_TU_INSIGNIA_ORACLE">
-        <img src="URL_IMAGEN_ORACLE" width="120">
-      </a>
+      <img src="./imagenes/20260410%20Oracle%20Cloud%20Infrastructure%202025%20Foundations%20Associate.jpeg" width="130">
       <br>
       <strong>Oracle Cloud Infrastructure</strong>
       <br>
       Foundations Associate 2025
     </td>
     <td align="center" width="33%">
-      <a href="https://www.credly.com/badges/8f406cc2-fab8-4e2f-97ec-6944c51a22fa/public_url">
-        <img src="URL_IMAGEN_CISCO" width="120">
+      <a href="https://www.credly.com/badges/19a84aa1-36b5-4ae0-9f5e-02002c9be2e6">
+        <img src="./imagenes/cisco-certified-support-technician-cybersecurity-cc.png" width="130">
       </a>
       <br>
       <strong>Cisco CCST</strong>
@@ -175,9 +174,7 @@
       Cybersecurity
     </td>
     <td align="center" width="33%">
-      <a href="URL_DE_TU_CERTIFICADO_GH300">
-        <img src="URL_IMAGEN_GH300" width="120">
-      </a>
+      <img src="./imagenes/GH300.png" width="130">
       <br>
       <strong>GH-300</strong>
       <br>
@@ -185,6 +182,7 @@
     </td>
   </tr>
 </table>
+
 
 
 <h3 align="center">📚 Formación y programas de especialización</h3>
