@@ -18,7 +18,7 @@
       </ul>
     </td>
     <td width="25%" align="center">
-      <img width="180" src="https://github.com/user-attachments/assets/faa81cb9-0930-4a67-8b00-1574500e27bd" />
+      <img width="180" src="./imagenes/yo%20Goku.gif" />
     </td>
   </tr>
 </table>
