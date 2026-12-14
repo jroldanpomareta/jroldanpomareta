@@ -32,7 +32,7 @@
 
 <h2 align="center">🛠️ Stack técnico</h2>
 
-![Backend Stack con Shenron](backend_shenron_module.gif)
+![Backend Stack con Shenron](imagenes/backend_shenron_module.gif)
 
 
 <h2 align="center">📂 Proyectos</h2>
