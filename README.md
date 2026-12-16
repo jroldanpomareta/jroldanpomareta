@@ -130,7 +130,7 @@
     </td>
     <td align="center" width="25%">
       <a href="https://www.credly.com/earner/earned/badge/c2735e49-5c78-4baa-8027-1c010844b766">
-        <img src="./imagenes/AI901.png" width="130">
+        <img src="./imagenes/microsoft-certified-azure-ai-fundamentals.1.png" width="130">
       </a>
       <br>
       <strong>Microsoft Certified</strong>
