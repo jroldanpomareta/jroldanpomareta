@@ -103,14 +103,15 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <img src="./imagenes/20260410%20Oracle%20Cloud%20Infrastructure%202025%20Foundations%20Associate.jpeg" width="130">
       <br>
       <strong>Oracle Cloud Infrastructure</strong>
       <br>
       Foundations Associate 2025
     </td>
-    <td align="center" width="33%">
+
+    <td align="center" width="25%">
       <a href="https://www.credly.com/badges/19a84aa1-36b5-4ae0-9f5e-02002c9be2e6">
         <img src="./imagenes/cisco-certified-support-technician-cybersecurity-cc.png" width="130">
       </a>
@@ -119,12 +120,23 @@
       <br>
       Cybersecurity
     </td>
-    <td align="center" width="33%">
+
+    <td align="center" width="25%">
       <img src="./imagenes/GH300.png" width="130">
       <br>
       <strong>GH-300</strong>
       <br>
       GitHub Copilot
+    </td>
+
+    <td align="center" width="25%">
+      <a href="https://www.credly.com/earner/earned/badge/c2735e49-5c78-4baa-8027-1c010844b766">
+        <img src="./imagenes/AI901.png" width="130">
+      </a>
+      <br>
+      <strong>Microsoft AI-901</strong>
+      <br>
+      Azure AI Fundamentals
     </td>
   </tr>
 </table>
