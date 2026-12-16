@@ -99,6 +99,7 @@
 <h2 align="center">🎓 Certificaciones y formación</h2>
 
 
+
 <h3 align="center">🏆 Certificaciones</h3>
 
 <table align="center">
@@ -134,12 +135,13 @@
         <img src="./imagenes/AI901.png" width="130">
       </a>
       <br>
-      <strong>Microsoft AI-901</strong>
+      <strong>Microsoft Certified</strong>
       <br>
       Azure AI Fundamentals
     </td>
   </tr>
 </table>
+
 
 
 
