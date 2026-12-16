@@ -100,6 +100,7 @@
 
 
 
+
 <h3 align="center">🏆 Certificaciones</h3>
 
 <table align="center">
@@ -111,7 +112,6 @@
       <br>
       Foundations Associate 2025
     </td>
-
     <td align="center" width="25%">
       <a href="https://www.credly.com/badges/19a84aa1-36b5-4ae0-9f5e-02002c9be2e6">
         <img src="./imagenes/cisco-certified-support-technician-cybersecurity-cc.png" width="130">
@@ -121,7 +121,6 @@
       <br>
       Cybersecurity
     </td>
-
     <td align="center" width="25%">
       <img src="./imagenes/GH300.png" width="130">
       <br>
@@ -129,7 +128,6 @@
       <br>
       GitHub Copilot
     </td>
-
     <td align="center" width="25%">
       <a href="https://www.credly.com/earner/earned/badge/c2735e49-5c78-4baa-8027-1c010844b766">
         <img src="./imagenes/AI901.png" width="130">
@@ -141,6 +139,7 @@
     </td>
   </tr>
 </table>
+
 
 
 
