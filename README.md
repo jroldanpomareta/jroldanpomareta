@@ -135,7 +135,7 @@
       <br>
       <strong>Microsoft Certified</strong>
       <br>
-      Azure AI Fundamentals
+      AI 901: Azure AI Fundamentals
     </td>
   </tr>
 </table>
