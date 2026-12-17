@@ -126,14 +126,14 @@
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="https://www.credly.com/earner/earned/badge/c2735e49-5c78-4baa-8027-1c010844b766">
-        <img src="./imagenes/microsoft-certified-azure-ai-fundamentals.1.png" width="130">
-      </a>
-      <br>
-      <strong>Microsoft Certified</strong>
-      <br>
-      AI-901: Azure AI Fundamentals
-    </td>
+  <a href="https://www.credly.com/earner/earned/badge/00349a1a-6635-4373-adfa-fee8ea640f10">
+    <img src="./imagenes/microsoft-certified-azure-fundamentals.1.webp" width="130" alt="Microsoft Azure Fundamentals AZ-900">
+  </a>
+  <br>
+  <strong>Microsoft Certified</strong>
+  <br>
+  AZ-900: Azure Fundamentals
+</td>
     <td align="center" width="33%">
       <img src="./imagenes/microsoft-certified-azure-fundamentals.1.webp" width="130">
       <br>
