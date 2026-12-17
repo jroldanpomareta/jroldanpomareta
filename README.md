@@ -98,61 +98,33 @@
 
 <h2 align="center">🎓 Certificaciones y formación</h2>
 
-
-
-
-<h3 align="center">🏆 Certificaciones</h3>
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <img src="./imagenes/20260410%20Oracle%20Cloud%20Infrastructure%202025%20Foundations%20Associate.jpeg" width="130">
-      <br>
-      <strong>Oracle Cloud Infrastructure</strong>
-      <br>
-      Foundations Associate 2025
-    </td>
-    <td align="center" width="33%">
-      <a href="https://www.credly.com/badges/19a84aa1-36b5-4ae0-9f5e-02002c9be2e6">
-        <img src="./imagenes/cisco-certified-support-technician-cybersecurity-cc.png" width="130">
-      </a>
-      <br>
-      <strong>Cisco CCST</strong>
-      <br>
-      Cybersecurity
-    </td>
-    <td align="center" width="33%">
-      <img src="./imagenes/GH300.png" width="130">
-      <br>
-      <strong>GH-300</strong>
-      <br>
-      GitHub Copilot
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" colspan="2">
-      <a href="https://www.credly.com/earner/earned/badge/c2735e49-5c78-4baa-8027-1c010844b766">
-        <img src="./imagenes/microsoft-certified-azure-ai-fundamentals.1.png" width="130">
-      </a>
-      <br>
-      <strong>Microsoft Certified</strong>
-      <br>
-      AI-901: Azure AI Fundamentals
-    </td>
-    <td align="center" width="50%">
-      <a href="https://www.credly.com/earner/earned/badge/5a26568c-09ba-4f66-bb82-9e6fd33f4fe2">
-        <img src="./imagenes/it-specialist-java.1.png" width="130">
-      </a>
-      <br>
-      <strong>IT Specialist</strong>
-      <br>
-      INF303: Java
-    </td>
-  </tr>
-</table>
-
-
-
+<tr>
+  <td align="center" width="25%">
+    <a href="https://www.credly.com/earner/earned/badge/c2735e49-5c78-4baa-8027-1c010844b766">
+      <img src="./imagenes/microsoft-certified-azure-ai-fundamentals.1.png" width="130">
+    </a>
+    <br>
+    <strong>Microsoft Certified</strong>
+    <br>
+    AI-901: Azure AI Fundamentals
+  </td>
+  <td align="center" width="25%">
+    <img src="./imagenes/microsoft-certified-azure-fundamentals.1.webp" width="130">
+    <br>
+    <strong>Microsoft Certified</strong>
+    <br>
+    AZ-900: Azure Fundamentals
+  </td>
+  <td align="center" width="25%">
+    <a href="https://www.credly.com/earner/earned/badge/5a26568c-09ba-4f66-bb82-9e6fd33f4fe2">
+      <img src="./imagenes/it-specialist-java.1.png" width="130">
+    </a>
+    <br>
+    <strong>IT Specialist</strong>
+    <br>
+    INF303: Java
+  </td>
+</tr>
 
 
 <h3 align="center">📚 Formación y programas de especialización</h3>
