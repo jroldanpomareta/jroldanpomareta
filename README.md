@@ -137,6 +137,15 @@
       <br>
       AI 901: Azure AI Fundamentals
     </td>
+    <td align="center" width="20%">
+  <a href="https://www.credly.com/earner/earned/badge/5a26568c-09ba-4f66-bb82-9e6fd33f4fe2">
+    <img src="./imagenes/it-specialist-java.1.png" width="130">
+  </a>
+  <br>
+  <strong>IT Specialist</strong>
+  <br>
+  INF303: Java Specialist
+</td>
   </tr>
 </table>
 
