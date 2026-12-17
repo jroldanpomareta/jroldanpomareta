@@ -135,14 +135,14 @@
       AI-901: Azure AI Fundamentals
     </td>
     <td align="center" width="33%">
-      <a href="https://www.credly.com/earner/earned/badge/00349a1a-6635-4373-adfa-fee8ea640f10">
-        <img src="./imagenes/microsoft-certified-azure-fundamentals.1.webp" width="130">
-      </a>
-      <br>
-      <strong>Microsoft Certified</strong>
-      <br>
-      AZ-900: Azure Fundamentals
-    </td>
+  <a href="https://www.credly.com/earner/earned/badge/00349a1a-6635-4373-adfa-fee8ea640f10">
+    <img src="./imagenes/microsoft-certified-azure-fundamentals.1.png" width="130" alt="Azure Fundamentals AZ-900">
+  </a>
+  <br>
+  <strong>Microsoft Certified</strong>
+  <br>
+  AZ-900: Azure Fundamentals
+</td>
     <td align="center" width="33%">
       <a href="https://www.credly.com/earner/earned/badge/5a26568c-09ba-4f66-bb82-9e6fd33f4fe2">
         <img src="./imagenes/it-specialist-java.1.png" width="130">
