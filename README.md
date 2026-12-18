@@ -150,7 +150,7 @@
       <br>
       <strong>IT Specialist</strong>
       <br>
-      INF303: Java
+      INF304: Java
     </td>
   </tr>
 </table>
